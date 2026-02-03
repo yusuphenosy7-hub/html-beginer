@@ -1,0 +1,111 @@
+/* General body styling */
+body {
+    background-color: #1a1a1a; /* dark but soft for eyes */
+    color: #ffffff;
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Headings */
+h1, h2 {
+    color: #4CAF50; /* Green for education / growth */
+    margin-top: 20px;
+}
+
+h1 {
+    font-size: 2.5em;
+}
+
+h2 {
+    font-size: 2em;
+    margin-bottom: 15px;
+}
+
+/* Paragraphs */
+p {
+    color: #e0e0e0; /* light gray for readability */
+    font-size: 1.1em;
+    margin: 10px 20px 30px 20px;
+    line-height: 1.6;
+}
+
+/* Navigation links (if any) */
+.nav-links, nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+    display: inline-block;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-links a, nav ul li {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #333333;
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: 1px solid #4CAF50;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.nav-links a:hover, nav ul li:hover {
+    background-color: #4CAF50;
+    color: black;
+}
+
+/* List styling (for combinations) */
+nav ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+nav ul li {
+    font-size: 1.2em;
+    padding: 10px 20px;
+    border: 1px solid #4CAF50;
+    border-radius: 8px;
+    width: 80%;
+    max-width: 600px;
+    background-color: #2a2a2a;
+    transition: all 0.3s ease;
+}
+
+nav ul li:hover {
+    background-color: #4CAF50;
+    color: black;
+}
+
+/* Footer styling */
+footer {
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #222222;
+    border-top: 2px solid #4CAF50;
+}
+
+footer p {
+    color: #ffffff;
+    font-size: 1.1em;
+}
+
+/* Responsive design */
+@media (max-width: 600px) {
+    nav ul li {
+        width: 90%;
+    }
+
+    .nav-links {
+        flex-direction: column;
+    }
+
+    .nav-links a {
+        margin-bottom: 10px;
+    }
+}
